@@ -1,7 +1,7 @@
 ## Creational
- - [Abstract Factory](AbstractFactory)
+ - [Abstract Factory](Abstract-Factory)
  - [Builder](Builder)
- - [Factory Method](FactoryMethod)
+ - [Factory Method](Factory-Method)
  - [Prototype](Prototype)
  - [Singleton](Singleton)
 
@@ -15,7 +15,7 @@
  - [Proxy](Proxy)
 
 ## Behavioral
- - [Chain Of Responsibility](ChainOfResponsibility)
+ - [Chain Of Responsibility](Chain-Of-Responsibility)
  - [Command](Command)
  - [Interpreter](Interpreter)
  - [Iterator](Iterator)
@@ -24,5 +24,5 @@
  - [Observer](Observer)
  - [State](State)
  - [Strategy](Strategy)
- - [Template Method](TemplateMethod)
+ - [Template Method](Template-Method)
  - [Visitor](Visitor)
